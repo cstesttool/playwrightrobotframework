@@ -1,0 +1,27 @@
+{"level":30,"time":"2026-05-23T05:15:29.132Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Listening on 127.0.0.1:64853"}
+{"level":30,"time":"2026-05-23T05:15:29.489Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-05-23T05:15:30.022Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Adding browser to stack: chromium, version: 147.0.7727.15"}
+{"level":30,"time":"2026-05-23T05:15:30.023Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-05-23T05:15:30.024Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-05-23T05:15:30.049Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-05-23T05:15:30.049Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":true,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":720,\"width\":1280}}"}
+{"level":30,"time":"2026-05-23T05:15:30.050Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"currentBrowser: {\"_contextStack\":[],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@206f2e34006a2400935a2fb3395959fd\"},\"name\":\"chromium\",\"id\":\"browser=2353b458-fee2-436e-86e3-7bfe85668160\",\"headless\":false}"}
+{"level":30,"time":"2026-05-23T05:15:30.050Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Trace file: "}
+{"level":30,"time":"2026-05-23T05:15:30.099Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Setting default timeout for context context=810594ca-f63c-466c-b217-abc8cb28510e to 10000"}
+{"level":30,"time":"2026-05-23T05:15:30.099Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Changed active context: context=810594ca-f63c-466c-b217-abc8cb28510e"}
+{"level":30,"time":"2026-05-23T05:15:30.100Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"End of node method newContext"}
+{"level":30,"time":"2026-05-23T05:15:30.113Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-05-23T05:15:30.114Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"currentBrowser: {\"_contextStack\":[{\"id\":\"context=810594ca-f63c-466c-b217-abc8cb28510e\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@27e1718d8c4da22192b6465a490ec277\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":true,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":720,\"width\":1280}},\"traceFile\":\"\"}],\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@206f2e34006a2400935a2fb3395959fd\"},\"name\":\"chromium\",\"id\":\"browser=2353b458-fee2-436e-86e3-7bfe85668160\",\"headless\":false}"}
+{"level":30,"time":"2026-05-23T05:15:30.449Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Video path: undefined"}
+{"level":30,"time":"2026-05-23T05:15:30.449Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Changed active page"}
+{"level":30,"time":"2026-05-23T05:15:34.089Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"End of node method newPage"}
+{"level":30,"time":"2026-05-23T05:15:34.099Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-05-23T05:15:34.101Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-05-23T05:15:34.130Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Start of node method click"}
+{"level":30,"time":"2026-05-23T05:15:34.131Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Strict mode is enabled, find Locator with xpath=//*[text()='New Tab'] in page."}
+{"level":30,"time":"2026-05-23T05:15:34.421Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"End of node method click"}
+{"level":30,"time":"2026-05-23T05:15:39.502Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-05-23T05:15:39.503Z","pid":10772,"hostname":"DESKTOP-4U27L9N","Take screenshot with options: ":{"path":"C:\\Users\\lokesh_gorantla\\Documents\\PlaywrightRobot\\browser\\screenshot\\fail-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-05-23T05:15:41.575Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2026-05-23T05:36:12.264Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Removed page=b3421f68-d40a-4413-a631-7dbb9243420f from context=810594ca-f63c-466c-b217-abc8cb28510e page stack"}
+{"level":30,"time":"2026-05-23T05:36:12.265Z","pid":10772,"hostname":"DESKTOP-4U27L9N","msg":"Removed page=b81c0c2b-d43a-4dbd-8816-913364d0627b from context=810594ca-f63c-466c-b217-abc8cb28510e page stack"}

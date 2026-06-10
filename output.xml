@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-05-23T19:11:45.732177" rpa="false" schemaversion="5">
+<suite id="s1" name="TC09 Mouse" source="C:\Users\lokesh_gorantla\Documents\PlaywrightRobot\tests\TC09_Mouse.robot">
+<test id="s1-t1" name="TC09 Mouse" line="5">
+<kw name="Open Browser" owner="Browser">
+<msg time="2026-05-23T19:11:46.242610" level="WARN">Open Browser is for quick experimentation and debugging only. Use New Page for production.</msg>
+<msg time="2026-05-23T19:11:46.243532" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\lokesh_gorantla\\Documents\\PlaywrightRobot\\browser\\traces\\temp\\312c7cd3-f283-42ed-9845-2a1596c3fd4c"}</msg>
+<msg time="2026-05-23T19:11:46.277599" level="INFO">Starting Browser process C:\Users\lokesh_gorantla\AppData\Local\Programs\Python\Python314\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:57720</msg>
+<msg time="2026-05-23T19:11:48.381735" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\lokesh_gorantla\\Documents\\PlaywrightRobot\\browser\\traces\\temp\\312c7cd3-f283-42ed-9845-2a1596c3fd4c"}</msg>
+<msg time="2026-05-23T19:11:48.385252" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": true,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-05-23T19:11:48.442116" level="INFO">Successfully created context. </msg>
+<msg time="2026-05-23T19:11:48.442791" level="INFO">{'acceptDownloads': True, 'bypassCSP': True, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<msg time="2026-05-23T19:11:50.414111" level="INFO">Successfully initialized new page object and opened url: https://demo.guru99.com/test/simple_context_menu.html</msg>
+<arg>https://demo.guru99.com/test/simple_context_menu.html</arg>
+<arg>chromium</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Opens a new browser instance. Use this keyword for quick experiments or debugging sessions.</doc>
+<status status="PASS" start="2026-05-23T19:11:46.241762" elapsed="4.172622"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-23T19:11:53.417258" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-23T19:11:50.415036" elapsed="3.002499"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-05-23T19:11:53.419778" level="INFO">Clicks the element 'xpath=//*[text()='right click me']'.</msg>
+<arg>xpath=//*[text()='right click me']</arg>
+<arg>button=right</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-05-23T19:11:53.418342" elapsed="0.148437"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-23T19:11:56.569781" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-23T19:11:53.568028" elapsed="3.001928"/>
+</kw>
+<kw name="Promise To" owner="Browser">
+<msg time="2026-05-23T19:11:56.573102" level="INFO">${promise} = &lt;Future at 0x1c34eaff890 state=running&gt;</msg>
+<var>${promise}</var>
+<arg>Wait For Alert</arg>
+<arg>action=accept</arg>
+<tag>Wait</tag>
+<doc>Wrap a Browser library keyword and make it a promise.</doc>
+<status status="PASS" start="2026-05-23T19:11:56.570335" elapsed="0.002843"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-05-23T19:11:56.574653" level="INFO">Clicks the element 'xpath=//*[text()='Edit']'.</msg>
+<arg>xpath=//*[text()='Edit']</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-05-23T19:11:56.573733" elapsed="0.089090"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-23T19:11:59.668001" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-23T19:11:56.665690" elapsed="3.002527"/>
+</kw>
+<kw name="Wait For" owner="Browser">
+<msg time="2026-05-23T19:11:59.670664" level="INFO">${text} = clicked: edit</msg>
+<var>${text}</var>
+<arg>${promise}</arg>
+<tag>Wait</tag>
+<doc>Waits for promises to finish and returns results from them.</doc>
+<status status="PASS" start="2026-05-23T19:11:59.668758" elapsed="0.001989"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-23T19:11:59.671667" elapsed="0.001006"/>
+</kw>
+<msg time="2026-05-23T19:11:59.699304" level="INFO">Switching context to context=42661a42-fbc3-495e-a60a-caa6fdf11352 in CURRENT</msg>
+<msg time="2026-05-23T19:11:59.709077" level="INFO">Successfully changed active context: context=42661a42-fbc3-495e-a60a-caa6fdf11352</msg>
+<msg time="2026-05-23T19:11:59.796354" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2026-05-23T19:11:46.240587" elapsed="13.432601"/>
+</test>
+<status status="PASS" start="2026-05-23T19:11:45.734306" elapsed="14.064533"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TC09 Mouse" id="s1" pass="1" fail="0" skip="0">TC09 Mouse</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-05-23T19:11:46.242610" level="WARN">Open Browser is for quick experimentation and debugging only. Use New Page for production.</msg>
+</errors>
+</robot>
